@@ -20,8 +20,8 @@
   <!-- use agl revisions/branches here -->
 
   <!-- AGL things. -->
-  <project name="AGL/meta-agl" path="meta-agl" />
-  <project name="AGL/meta-agl-demo" path="meta-agl-demo" />
+  <project name="automotive-grade-linux/meta-agl" path="meta-agl" remote="github" revision="trout-sodev" />
+  <project name="automotive-grade-linux/meta-agl-demo" path="meta-agl-demo" remote="github" revision="trout-sodev" />
   <project name="AGL/meta-agl-devel" path="meta-agl-devel" />
 
 
